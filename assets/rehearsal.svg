@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="160" viewBox="0 0 1000 160" role="img" aria-label="The 60-minute rehearsal slot included a 15-minute delay, a 44-minute set and one minute to spare.">
+<title>The 60-minute rehearsal slot included a 15-minute delay, a 44-minute set and one minute to spare.</title>
+<style>.scan{animation:time 12s linear infinite}@keyframes time{0%{opacity:0}3%,95%{opacity:1}100%{opacity:0;transform:translateX(924px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1000" height="160" rx="14" fill="#0E191F"/>
+<rect x="38" y="60" width="924" height="46" rx="6" fill="#26363B"/>
+<path d="M44 60H267V106H44Q38 106 38 100V66Q38 60 44 60" fill="#FFAE62"/>
+<rect x="271" y="60" width="675.6" height="46" fill="#60FFC2"/>
+<path d="M954 60V106" stroke="#B0C7C1" stroke-width="11"/>
+<g stroke="#0A1116" opacity=".17">
+<path d="M53.4 60v6"/>
+<path d="M68.8 60v6"/>
+<path d="M84.2 60v6"/>
+<path d="M99.6 60v6"/>
+<path d="M115.0 60v12"/>
+<path d="M130.4 60v6"/>
+<path d="M145.8 60v6"/>
+<path d="M161.2 60v6"/>
+<path d="M176.6 60v6"/>
+<path d="M192.0 60v12"/>
+<path d="M207.4 60v6"/>
+<path d="M222.8 60v6"/>
+<path d="M238.2 60v6"/>
+<path d="M253.6 60v6"/>
+<path d="M269.0 60v12"/>
+<path d="M284.4 60v6"/>
+<path d="M299.8 60v6"/>
+<path d="M315.2 60v6"/>
+<path d="M330.6 60v6"/>
+<path d="M346.0 60v12"/>
+<path d="M361.4 60v6"/>
+<path d="M376.8 60v6"/>
+<path d="M392.2 60v6"/>
+<path d="M407.6 60v6"/>
+<path d="M423.0 60v12"/>
+<path d="M438.4 60v6"/>
+<path d="M453.8 60v6"/>
+<path d="M469.2 60v6"/>
+<path d="M484.6 60v6"/>
+<path d="M500.0 60v12"/>
+<path d="M515.4 60v6"/>
+<path d="M530.8 60v6"/>
+<path d="M546.2 60v6"/>
+<path d="M561.6 60v6"/>
+<path d="M577.0 60v12"/>
+<path d="M592.4 60v6"/>
+<path d="M607.8 60v6"/>
+<path d="M623.2 60v6"/>
+<path d="M638.6 60v6"/>
+<path d="M654.0 60v12"/>
+<path d="M669.4 60v6"/>
+<path d="M684.8 60v6"/>
+<path d="M700.2 60v6"/>
+<path d="M715.6 60v6"/>
+<path d="M731.0 60v12"/>
+<path d="M746.4 60v6"/>
+<path d="M761.8 60v6"/>
+<path d="M777.2 60v6"/>
+<path d="M792.6 60v6"/>
+<path d="M808.0 60v12"/>
+<path d="M823.4 60v6"/>
+<path d="M838.8 60v6"/>
+<path d="M854.2 60v6"/>
+<path d="M869.6 60v6"/>
+<path d="M885.0 60v12"/>
+<path d="M900.4 60v6"/>
+<path d="M915.8 60v6"/>
+<path d="M931.2 60v6"/>
+<path d="M946.6 60v6"/>
+</g>
+<text x="38" y="39" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="19" fill="#F3F8F5" letter-spacing="1.2" font-weight="bold">SETFLOWSYNC  /  REHEARSAL</text>
+<text x="962" y="39" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="18" fill="#ACBFBE" letter-spacing="1" text-anchor="end">60 MIN SLOT</text>
+<text x="153" y="91" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="20" fill="#0A1015" letter-spacing="0.1" text-anchor="middle" font-weight="bold">15 MIN DELAY</text>
+<text x="608" y="91" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="20" fill="#0A1015" letter-spacing="0.1" text-anchor="middle" font-weight="bold">44 MIN SET</text>
+<text x="38" y="136" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="17" fill="#ACBFBE" letter-spacing="0" >00:00</text>
+<text x="269" y="136" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="17" fill="#ACBFBE" letter-spacing="0" text-anchor="middle">00:15</text>
+<text x="962" y="136" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="17" fill="#F3F8F5" letter-spacing="0.4" text-anchor="end">1 MIN TO SPARE</text>
+<g class="scan"><path d="M38 52v61" stroke="white" stroke-width="2.5"/><path d="M32 48h12l-6 8Z" fill="white"/></g>
+</svg>

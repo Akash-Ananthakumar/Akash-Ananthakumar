@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="68" viewBox="0 0 1000 68" role="img" aria-label="03 / Toolkit">
+<title>03 / Toolkit</title>
+<style>.v{transform-origin:0 34px;animation:vu 1.3s ease-in-out alternate infinite}@keyframes vu{0%{transform:scaleY(.4)}45%{transform:scaleY(1)}82%{transform:scaleY(.57)}100%{transform:scaleY(.82)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1000" height="68" rx="9" fill="#0A1319"/><path d="M62 14v40" stroke="#33544F" stroke-width="1.5"/>
+<text x="16" y="42" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="23" fill="#60FFC2" letter-spacing="0.4" font-weight="bold">03</text>
+<g fill="#F3F8F5" transform="translate(82 45) scale(0.033000 -0.033000)"><path transform="translate(0)" d="M228 0V580H24V700H564V580H360V0Z"/><path transform="translate(554)" d="M306 -14Q232 -14 173.0 16.0Q114 46 80.0 103.0Q46 160 46 240V256Q46 336 80.0 393.0Q114 450 173.0 480.0Q232 510 306 510Q380 510 439.0 480.0Q498 450 532.0 393.0Q566 336 566 256V240Q566 160 532.0 103.0Q498 46 439.0 16.0Q380 -14 306 -14ZM306 98Q364 98 402.0 135.5Q440 173 440 243V253Q440 323 402.5 360.5Q365 398 306 398Q248 398 210.0 360.5Q172 323 172 253V243Q172 173 210.0 135.5Q248 98 306 98Z"/><path transform="translate(1132)" d="M306 -14Q232 -14 173.0 16.0Q114 46 80.0 103.0Q46 160 46 240V256Q46 336 80.0 393.0Q114 450 173.0 480.0Q232 510 306 510Q380 510 439.0 480.0Q498 450 532.0 393.0Q566 336 566 256V240Q566 160 532.0 103.0Q498 46 439.0 16.0Q380 -14 306 -14ZM306 98Q364 98 402.0 135.5Q440 173 440 243V253Q440 323 402.5 360.5Q365 398 306 398Q248 398 210.0 360.5Q172 323 172 253V243Q172 173 210.0 135.5Q248 98 306 98Z"/><path transform="translate(1710)" d="M70 0V700H196V0Z"/><path transform="translate(1942)" d="M70 0V700H196V313H214L378 496H542L313 256L550 0H388L214 197H196V0Z"/><path transform="translate(2472)" d="M70 0V496H196V0ZM133 554Q99 554 75.5 576.0Q52 598 52 634Q52 670 75.5 692.0Q99 714 133 714Q168 714 191.0 692.0Q214 670 214 634Q214 598 191.0 576.0Q168 554 133 554Z"/><path transform="translate(2704)" d="M260 0Q211 0 180.5 30.5Q150 61 150 112V392H26V496H150V650H276V496H412V392H276V134Q276 104 304 104H400V0Z"/></g>
+<text x="872" y="40" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="17" fill="#60FFC2" letter-spacing="2" text-anchor="end" font-weight="bold">MIX</text>
+<rect class="v" x="894" y="28.0" width="5" height="12" rx="2.5" fill="#60FFC2" style="animation-delay:-0.250s"/>
+<rect class="v" x="904" y="22.5" width="5" height="23" rx="2.5" fill="#60FFC2" style="animation-delay:-0.833s"/>
+<rect class="v" x="914" y="17.0" width="5" height="34" rx="2.5" fill="#60FFC2" style="animation-delay:-0.333s"/>
+<rect class="v" x="924" y="25.0" width="5" height="18" rx="2.5" fill="#60FFC2" style="animation-delay:-0.917s"/>
+<rect class="v" x="934" y="20.0" width="5" height="28" rx="2.5" fill="#60FFC2" style="animation-delay:-0.417s"/>
+<rect class="v" x="944" y="14.5" width="5" height="39" rx="2.5" fill="#FFAE62" style="animation-delay:-1.000s"/>
+<rect class="v" x="954" y="25.5" width="5" height="17" rx="2.5" fill="#60FFC2" style="animation-delay:-0.500s"/>
+<rect class="v" x="964" y="28.5" width="5" height="11" rx="2.5" fill="#60FFC2" style="animation-delay:-0.000s"/>
+<rect class="v" x="974" y="23.5" width="5" height="21" rx="2.5" fill="#60FFC2" style="animation-delay:-0.583s"/>
+</svg>
